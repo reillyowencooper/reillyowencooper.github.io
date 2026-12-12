@@ -15,7 +15,17 @@
         <title>Reilly Cooper</title>
         <meta name="description" content="Reilly Cooper's website">
         <meta name="author" content="Reilly Cooper">
-        <meta name="twitter:card" content="summary">
+        <meta property="og:title" content="Reilly Cooper">
+        <meta property="og:description" content="Microbial ecologist and computational biologist.">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://reillycooper.com/">
+        <meta property="og:image" content="https://reillycooper.com/og-image.png">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="A petri dish with four colonies beside the name Reilly Cooper">
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+        <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:site" content="@reillycoopersci">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <style>
@@ -32,12 +42,27 @@
             max-width:42em;margin:15 auto;
         
             }
+
+            #slide {
+                float: right;
+                width: 150px;
+                height: 150px;
+                margin: 0 0 10px 20px;
+                cursor: pointer;
+                touch-action: manipulation;
+            }
+
+            @media (max-width: 480px) {
+                #slide { width: 110px; height: 110px; margin-left: 12px; }
+            }
         </style>
     </head>
 
 
     <body>
         <div id="maincontent" style="margin-top:70px">
+            <canvas id="slide" role="img"
+                aria-label="A stylized microscope view. Small microbes swim across it."></canvas>
             <h2>Reilly Cooper</h2>
             <p>I'm a microbial ecologist and computational biologist.</p>
             <p>
@@ -70,10 +95,11 @@
                 <li>I released a set of biology-inspired cryptography puzzles called <a href="https://www.hypercellection.com/">HYPERCELLECTION</a>. Give them a try!</li>
                 <li>I make electronic and ambient music</li>
                 <li>I love long distance swimming, so if you know of any 5k+ races in interesting places I'd love to hear about them</li>
-                <li>Email me at my Github username at gmail dot com</li>
+                <li>Email me at <a href="mailto:reilly.owen.cooper@gmail.com">reilly.owen.cooper@gmail.com</a></li>
                 <li>If you're in the Bay Area and want to collaborate on interesting biological ideas (particularly in the areas at the top!), please get in touch</li>
             </ul>
         </div>
+        <script src="/slide.js" defer></script>
     </body>
 
 </html>
